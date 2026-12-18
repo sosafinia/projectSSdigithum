@@ -1,0 +1,14 @@
+/* css styles */
+.navbar {
+  background-color: #4B0082 !important;
+}
+.navbar a, .navbar-brand {
+  color: #FFFFFF !important;
+}
+.navbar a:hover {
+  color: #F1C40F !important;
+}
+
+h1, h2, h3 {
+  color: #2C3E50;
+}

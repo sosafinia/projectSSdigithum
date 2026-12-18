@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: ./docs
+
+website:
+  title: "Полемическое поле «Искры»"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Отчёт
+    right:
+      - icon: github
+        href: https://github.com/твой_логин/твой_репозиторий
+        text: GitHub
+
+format:
+  html:
+    theme: litera
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    mainfont: "Morph"
+
+editor: visual
